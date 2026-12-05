@@ -1,0 +1,5 @@
+name: "video_creation_workflow"
+title: "Video Creation Workflow (Fused)"
+description: "Create a finished video end to end with a fused pipeline: virtual-crew pre-production and locked creative package, six-part prompts or code animation, per-segment frame verification, decoupled audio and subtitle layers, and deterministic FFmpeg assembly and export."
+category: "Media and creation"
+include_in_prompt: false
